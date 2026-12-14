@@ -1,0 +1,15 @@
+{
+  "name": "clearpath",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-first debt relief matching platform (prototype)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
